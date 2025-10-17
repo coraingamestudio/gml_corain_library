@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_import_corain_library",
+  "%Name":"scr_import_lib",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_import_corain_library",
+  "name":"scr_import_lib",
   "parent":{
     "name":"Corain Library",
     "path":"folders/Corain Library.yy",

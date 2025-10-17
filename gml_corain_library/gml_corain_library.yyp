@@ -21,7 +21,7 @@
   "name":"gml_corain_library",
   "resources":[
     {"id":{"name":"clib","path":"objects/clib/clib.yy",},},
-    {"id":{"name":"scr_import_corain_library","path":"scripts/scr_import_corain_library/scr_import_corain_library.yy",},},
+    {"id":{"name":"scr_import_lib","path":"scripts/scr_import_lib/scr_import_lib.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
